@@ -1,0 +1,1 @@
+"""Shared pipeline modules for the horror video generator."""

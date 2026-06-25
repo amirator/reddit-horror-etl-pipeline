@@ -1,0 +1,33 @@
+{
+  "pipeline_version": "1.0",
+  "video_title": "The Door That Wasn't There",
+  "source": {
+    "reddit_id": "abc123",
+    "subreddit": "nosleep",
+    "title": "I found a door in my basement that wasn't there yesterday",
+    "author": "throwaway",
+    "url": "https://reddit.com/r/nosleep/comments/abc123/...",
+    "score": 4200
+  },
+  "voiceover_file": "voiceover.mp3",
+  "bgm_file": "C:/path/to/assets/bgm/dark_ambient_01.mp3",
+  "word_timestamps": [
+    { "word": "I", "start": 0.0, "end": 0.12 },
+    { "word": "found", "start": 0.13, "end": 0.41 }
+  ],
+  "scenes": [
+    {
+      "scene_id": 1,
+      "text": "I found a door in my basement. It wasn't there yesterday.",
+      "image_prompt": "photorealistic 16:9 horror still...",
+      "image_file": "images/scene_001.png",
+      "start_time": 0.0,
+      "end_time": 4.2,
+      "words": [
+        { "word": "I", "start": 0.0, "end": 0.12 },
+        { "word": "found", "start": 0.13, "end": 0.41 }
+      ]
+    }
+  ],
+  "status": "ready_to_render"
+}
